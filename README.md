@@ -40,4 +40,4 @@ Go to Settings > Pages
 
 Choose branch: main and root folder
 
-URL will be: https://yourusername.github.io/modern-portfolio/
+URL will be: https://Litabe10111.github.io/modern-portfolio/
